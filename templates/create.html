@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Post | MyBlog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body data-page="create">
+    <header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="/">My<span>Blog</span></a><div class="nav-links"><a href="/">Home</a><a href="/#posts">All Posts</a><a class="nav-button active" href="/create">Create Post <span aria-hidden="true">+</span></a></div></nav></header>
+    <main class="form-page wrap"><a class="back-link" href="/">← Back to all posts</a><div class="form-heading"><p class="eyebrow">Your story starts here</p><h1>Create a post</h1><p>Write something worth sharing with the world.</p></div>
+        <div id="message" class="message" role="status" hidden></div>
+        <form id="post-form" class="post-form">
+            <label for="title">Post title<input id="title" name="title" type="text" maxlength="150" placeholder="Give your story a title" required></label>
+            <div class="form-row"><label for="author">Your name<input id="author" name="author" type="text" maxlength="80" placeholder="How should we credit you?" required></label><label for="category">Category<select id="category" name="category" required><option value="">Choose a category</option><option>Life</option><option>Technology</option><option>Travel</option><option>Food</option><option>Education</option><option>Ideas</option><option>Other</option></select></label></div>
+            <label for="content">Your story<textarea id="content" name="content" rows="10" placeholder="Start writing..." required></textarea></label>
+            <div class="form-actions"><a class="button button-light" href="/">Cancel</a><button class="button button-primary" type="submit">Publish blog <span aria-hidden="true">→</span></button></div>
+        </form>
+    </main>
+    <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="/">My<span>Blog</span></a><p>Made for curious minds. © <span id="year"></span> MyBlog</p></div></footer>
+</body>
+</html>

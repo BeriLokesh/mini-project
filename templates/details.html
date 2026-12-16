@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read a Post | MyBlog</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"><script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body data-page="details"><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="/">My<span>Blog</span></a><div class="nav-links"><a href="/">Home</a><a class="active" href="/#posts">All Posts</a><a class="nav-button" href="/create">Create Post <span aria-hidden="true">+</span></a></div></nav></header>
+    <main class="article-page wrap"><a class="back-link" href="/#posts">← Back to all posts</a><div id="message" class="message" role="status" hidden></div><article id="article" class="article" aria-live="polite"></article></main>
+    <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="/">My<span>Blog</span></a><p>Made for curious minds. © <span id="year"></span> MyBlog</p></div></footer>
+</body></html>
